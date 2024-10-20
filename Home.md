@@ -37,13 +37,25 @@ The calculator's interface consists of:
    cd calculator-tkinter
    ```
 
-3. **Run the script:**
+3. **Run the script**:
+   ```
    python calculator.py
+   ```
 
 4. The calculator window will open, and you can start performing calculations.
 
+## Screenshots
+
+*(Add screenshots showing the interface of the calculator)*
 
 ## Contributing
+
 Contributions are welcome! If you'd like to add more features or improve the code, feel free to fork the repository and submit a pull request.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+---
 
 This project is perfect for beginners to learn about GUI applications in Python and serves as a base for building more advanced calculators.
